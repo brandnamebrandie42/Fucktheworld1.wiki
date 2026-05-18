@@ -1,7 +1,4 @@
 Welcome to the Fucktheworld1 wiki!
 
-I use to have faith to have faith in a failure is stupid.
-
-The devil ( Sontu Garcia ) will never live what he's done to me down. 
-
-I was a Wicca Missionettes now due to the parental abuse by them and all of San Jose ca.
+           Wicca Witchcraft 
+  When praying doesn't fight off Hogwarts School demons and Spells Wicca paired with Holy Bible King James version along with the stolden Continued Holy Bible King James Version second Revelations that I had Started to write stolden by the wizards @harry Potter Hogwarts school.
