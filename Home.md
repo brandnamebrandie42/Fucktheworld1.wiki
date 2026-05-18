@@ -23,7 +23,7 @@ Table of Contents
 
 Wicca is a modern pagan, witchcraft religion that emphasizes the worship of nature and the reverence of the Earth. Central to Wiccan practice is the understanding and incorporation of the four classical elements: Earth, Air, Fire, and Water, along with Spirit, which serves as the unifying force. Each element embodies unique qualities and energies that practitioners can harness for personal growth, healing, and spiritual development.
 
-In this book, we will explore the significance of each element, their associations, and how they can be integrated into your practice. By understanding these elements, you can deepen your connection to the natural world and enhance your spiritual journey.
+In this we will explore the significance of each element, their associations, and how they can be integrated into your practice. By understanding these elements, you can deepen your connection to the natural world and enhance your spiritual journey.
 
 ---
 
