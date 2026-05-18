@@ -160,7 +160,7 @@ beedazzeled
 now
 brandie raquel freitas ,Ever ,brandie raquel wooten ,jackson .Tarot & Spellwork License (Custom)
 Copyright (c) 2026 Brandie raquel wooten
-Ownership All Facebook profiles, images on phone and http://www.freewill.com for personal last will. And card designs, artwork, written meanings, spiritual content, and branding associated with this project are the exclusive property of Ever Jackson.
+Ownership All Facebook profiles, images on phone and online on freewill.com for personal last will. And card designs, artwork, written meanings, spiritual content, and branding associated with this project are the exclusive property of Ever Jackson.
 Personal Use You are allowed to view, download, and use this content for personal, non-commercial purposes only.
 Restrictions You may NOT:
 Sell, resell, or commercially distribute this content
